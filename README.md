@@ -5,7 +5,7 @@ Dakar, Sénégal · UTC · Télétravail, hybride ou sur site
 
 Je développe des API et je m’intéresse à ce qui se passe lorsqu’une opération échoue, arrive deux fois ou reçoit une mise à jour tardive. Je recherche une équipe où je pourrai aussi contribuer à l’automatisation des déploiements et au suivi des services.
 
-[Me contacter](mailto:mamourousmanedrame@gmail.com) · [API Spring Boot](https://github.com/MamDrame/Java-RestAPI)
+[Me contacter](mailto:mamourousmanedrame@gmail.com) [Portfolio](www.mamdrame.com)
 
 ## Trois exemples de code
 
