@@ -17,16 +17,3 @@ Je développe des API et je m’intéresse à ce qui se passe lorsqu’une opér
 
 Ces exemples isolent une décision de chacun de mes projets techniques. Ils utilisent des données fictives et sont indépendants des applications complètes.
 
-## Essayer les trois exemples
-
-Depuis la racine du [dépôt des exemples](https://github.com/MamDrame/Mamdrame), avec un JDK 21, Rust stable et Go 1.21 ou ultérieur, sous macOS ou Linux :
-
-```sh
-sh run.sh
-```
-
-Chaque dossier contient aussi une commande pour tester un seul exemple. Aucun serveur, compte cloud ni accès à une base de données n’est nécessaire.
-
-## Ce que je souhaite approfondir
-
-Je m’intéresse particulièrement aux intégrations de paiement, aux logiciels métiers et aux systèmes de transport. J’aime travailler sur le contrat d’une API, les tests d’intégration et les indicateurs qui aident à diagnostiquer une erreur.
